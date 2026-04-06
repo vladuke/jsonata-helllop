@@ -1,0 +1,1 @@
+{"name": "jsonata","version": "1.0.0","description": "JSONata implementation in TypeScript","main": "index.js","scripts": {"test": "jest"},"repository": {"type": "git","url": "https://github.com/vladuke/jsonata-helllop.git"},"author": "vladuke","license": "MIT"}
